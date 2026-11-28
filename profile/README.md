@@ -17,6 +17,7 @@ If your company puts an AI agent in front of money, patients or customers, then 
 ### Start here
 
 - **[your-ai-is-safe-says-who](https://github.com/Potestas-AI/your-ai-is-safe-says-who)**: the book, free as a PDF. Your restaurant has an inspector. Your AI has a press release.
+- **[second-look](https://github.com/Potestas-AI/second-look)**: an inspector for the inspectors. Reads the results your AI safety test already made and shows the answers that passed without being read. Free, one file, works with promptfoo, garak and Inspect.
 - **[free-ai-safety-tools-tested](https://github.com/Potestas-AI/free-ai-safety-tools-tested)**: seven free AI safety tools run on four models. What they caught, what they missed, and what they cost.
 - **[saydo-gate](https://github.com/JosephCirello/saydo-gate)**: reads what an AI agent says and what it does, and blocks the forbidden tool call before it runs.
 - **[swarm-monitor](https://github.com/JosephCirello/swarm-monitor)**: can three cheap models, reading only what an agent did, catch the harmful things it did?
